@@ -2,55 +2,30 @@
     "report": "SPRINKSIGHTS",
     "reportingEngine": "LISTENING",
     "timeField": null,
-    "startTime": 1793217600000,
-    "endTime": 1795809599999,
+    "startTime": 1793476800000,
+    "endTime": 1796068799999,
     "timeZone": "Asia/Dubai",
     "page": 0,
     "pageSize": 20,
     "filters": [
         {
-            "dimensionName": "LST_THEME_TAG",
+            "dimensionName": "TOPIC_TAGS",
             "filterType": "IN",
             "values": [
-                "LMN Culture Themes"
+                "Plain"
             ],
             "details": {
-                "displayNameForWarning": "Theme Tag",
+                "displayNameForWarning": "Topic Tag",
                 "USE_SNAPSHOT_VALUE": false,
                 "type": "DIMENSION",
-                "OLD_DIM_NAME": "THEME_TAGS",
+                "OLD_DIM_NAME": "TOPIC_TAG",
                 "HAS_ALERT": false,
-                "nameQueryLookupSupported": "true",
                 "EXIST_FILTER": false,
                 "HAS_TOOLTIP_DATA": true,
                 "reportName": "SPRINKSIGHTS",
                 "reports": [
                     "SPRINKSIGHTS"
                 ],
-                "dataType": "PICKLIST"
-            }
-        },
-        {
-            "dimensionName": "TOPIC_IDS",
-            "filterType": "IN",
-            "values": [
-                "6b07eeddff5defd421f540c1"
-            ],
-            "details": {
-                "displayNameForWarning": "Topic",
-                "USE_SNAPSHOT_VALUE": false,
-                "type": "DIMENSION",
-                "dF": true,
-                "OLD_DIM_NAME": "TOPIC",
-                "nameQueryLookupSupported": "true",
-                "DRILLDOWN": false,
-                "EXIST_FILTER": false,
-                "reportName": "SPRINKSIGHTS",
-                "reports": [
-                    "SPRINKSIGHTS"
-                ],
-                "HAS_ALERT": false,
-                "HAS_TOOLTIP_DATA": true,
                 "dataType": null
             }
         },
@@ -59,7 +34,32 @@
             "filterType": "IN",
             "values": [
                 "NEWS",
-                "BLOGS"
+                "BLOGS",
+                "INSTAGRAM",
+                "FACEBOOK",
+                "SNAPCHAT",
+                "THREADS",
+                "TWITTER",
+                "BLUESKY",
+                "REDDIT",
+                "QUORA",
+                "TIKTOK",
+                "YOUTUBE",
+                "VK",
+                "FLICKR",
+                "RSS_FEED",
+                "WORDPRESS",
+                "FORUMS",
+                "REVIEWS",
+                "VIDEOS",
+                "VIDEO_COMMENTS",
+                "BLOG_COMMENTS",
+                "DATA_INGESTION",
+                "TV",
+                "PRINT",
+                "RADIO",
+                "CLASSIFIED",
+                "PODCAST"
             ],
             "details": {
                 "displayNameForWarning": "Source",
@@ -78,21 +78,22 @@
             }
         },
         {
-            "dimensionName": "LST_THEME",
+            "dimensionName": "COUNTRY",
             "filterType": "NIN",
             "values": [
-                "6b07fe8dff5defd421fd623c"
+                "UN"
             ],
             "details": {
-                "displayNameForWarning": "Theme",
+                "displayNameForWarning": "Country",
                 "USE_SNAPSHOT_VALUE": false,
                 "type": "DIMENSION",
-                "dF": true,
-                "OLD_DIM_NAME": "THEMES",
+                "DRILLDOWN_NAME": "Country (Geo Map)",
+                "OLD_DIM_NAME": "GEO",
                 "HAS_ALERT": false,
                 "nameQueryLookupSupported": "true",
-                "DRILLDOWN": false,
-                "EXIST_FILTER": false,
+                "CHART_TYPE": "MAP",
+                "missing": "UN",
+                "supportedMediaCSV": "TWITTER,QUORA,YOUTUBE,NEWS,BLOGS,FORUMS,REVIEWS,VIDEOS,TV,PRINT,RADIO,CLASSIFIED,PODCAST",
                 "HAS_TOOLTIP_DATA": true,
                 "reportName": "SPRINKSIGHTS",
                 "reports": [
@@ -104,8 +105,15 @@
     ],
     "groupBys": [
         {
-            "heading": "LST_THEME_0",
-            "dimensionName": "LST_THEME",
+            "heading": "LISTENING_MEDIA_TYPE_0",
+            "dimensionName": "LISTENING_MEDIA_TYPE",
+            "groupType": "FIELD",
+            "details": {},
+            "namedFilters": null
+        },
+        {
+            "heading": "TOPIC_IDS_1",
+            "dimensionName": "TOPIC_IDS",
             "groupType": "FIELD",
             "details": {},
             "namedFilters": null
@@ -125,14 +133,15 @@
     "streamRequestInfo": null,
     "additional": {
         "Timezone": "Asia/Dubai",
-        "translateResponse": "false",
-        "fetchUnhealthyAccounts": "false",
-        "widgetId": "6b08039fa43607fd9d4d0f21",
         "exportInfo": "false",
         "MARGIN": "false",
+        "translateResponse": "false",
+        "fetchUnhealthyAccounts": "false",
         "dashboardId": "6b047181e37db77869345c15",
         "engine": "LISTENING",
-        "chartType": "BAR",
+        "widgetId": "6b0c3003d3baeb001f555b54",
+        "STACKED": "true",
+        "chartType": "STACKED_BAR",
         "showRolloverTrends": "true"
     },
     "skipResolve": false,

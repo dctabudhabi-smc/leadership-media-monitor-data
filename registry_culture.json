@@ -71,9 +71,9 @@
       "needs": "Language and Topic; Mentions.",
       "file": "widgets_culture/language_topic.json",
       "status": "received",
-      "edited": "2026-11-28",
+      "edited": "2026-11-30",
       "run": "per period: 7D, 30D, 90D, YTD",
-      "note": "Sent with topic tag Plain; the refresh reads the three culture topics by ID, so the tag does not change the result."
+      "note": "Sent with topic tag Plain; the refresh reads the three culture topics by ID, so the tag does not change the result. Replaces the first culture language widget (which was limited to news and blogs from the two domain lists)."
     },
     "daily_mentions": {
       "title": "Mentions over time (Culture)",
@@ -230,6 +230,30 @@
       "edited": "2026-11-28",
       "run": "per period: 7D, 30D, 90D, YTD",
       "leader": "cul2"
+    },
+    "country_topic": {
+      "title": "Coverage by country (Culture)",
+      "feeds": [
+        "markets"
+      ],
+      "needs": "Country and Topic; Mentions. Unknown country excluded.",
+      "file": "widgets_culture/country_topic.json",
+      "status": "received",
+      "edited": "2026-11-30",
+      "run": "per period: 7D, 30D, 90D, YTD",
+      "note": "Sent with topic tag Plain; the refresh reads the three culture topics by ID, so the tag does not change the result."
+    },
+    "source_topic": {
+      "title": "Coverage by source (Culture)",
+      "feeds": [
+        "media"
+      ],
+      "needs": "Source and Topic; Mentions.",
+      "file": "widgets_culture/source_topic.json",
+      "status": "received",
+      "edited": "2026-11-30",
+      "run": "per period: 7D, 30D, 90D, YTD",
+      "note": "Sent with topic tag Plain; the refresh reads the three culture topics by ID, so the tag does not change the result."
     }
   }
 }
