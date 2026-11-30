@@ -979,7 +979,14 @@ def build_culture(data, msgs):
     try:
         use_profile("culture")
         lids = [k for k in leaders_file() if not k.startswith("_")]
+        missing = [r for r in REG if not (ROOT / REG[r]["file"]).exists()]
+        if missing or not REG.get("topic_totals"):
+            msgs.append(f"Culture: skipped this run, {len(missing)} widget files missing in widgets_culture ({', '.join(missing[:6])}{'...' if len(missing) > 6 else ''}); previous culture data kept")
+            return
         resolve_names()
+        if not NAME_MAP:
+            msgs.append("Culture: skipped this run, topic names could not be looked up from the IDs; previous culture data kept")
+            return
         rc = run_all()
         okc, mc = run_checks(rc, lids=lids)
         msgs.extend("Culture: " + m for m in mc)
